@@ -8,5 +8,10 @@
     "name": "微澜",
     "file": "ripple.wav",
     "sha256": "bae141d55d88b5435d04aef52bdec6ccdc07f8aa0643612571d4ca24e67edeb2"
+  },
+  {
+    "name": "风铃初响",
+    "file": "windbell.wav",
+    "sha256": "7200a85c103883a35c37e6de3b32ae2d8709536c4eb9457683c5020b133dd4ad"
   }
 ]
